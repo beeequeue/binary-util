@@ -41,7 +41,7 @@
     "@e18e/eslint-plugin": "0.8.1",
     "@tsconfig/node24": "24.0.5",
     "@tsconfig/strictest": "2.0.8",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.12",
     "@vitest/coverage-v8": "5.1.0",
     "lint-staged": "17.6.0",
     "oxfmt": "0.76.0",
